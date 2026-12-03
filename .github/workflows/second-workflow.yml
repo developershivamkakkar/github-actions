@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name:first-step
-        run: echo "bye to the code step by step"
+        run:echo "bye to the code step by step"
