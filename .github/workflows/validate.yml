@@ -12,6 +12,6 @@ jobs:
         run: test -f .github/index.html
     
       - name: validate js file
-        run: node --check script.js
+        run: node --check .github/script.js
         
 
